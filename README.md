@@ -2,6 +2,10 @@
 
 Group project for DSA8003 (MSc Data Analytics, Queen's University Belfast), Sep–Dec 2026. Five-person team; this repo holds my part, the calendar and holiday analysis.
 
+![Average hourly traffic on I-94 by day type: weekdays have morning and evening rush-hour peaks, weekends and holidays a single midday hump](daily_profiles.png)
+
+*Each thin line is one day; thick lines are the average for each day type.*
+
 ## The question
 
 Traffic on a major road follows the calendar: rush hours on workdays, a slower midday hump at weekends. We asked what kinds of day exist, whether it's the calendar or the weather that separates them, and which days break the pattern.
